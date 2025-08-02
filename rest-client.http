@@ -1,0 +1,23 @@
+GET http://localhost:3000
+
+###
+GET http://localhost:3000/songs
+
+###
+GET http://localhost:3000/songs/1
+
+###
+POST http://localhost:3000/songs
+Content-Type: application/json
+
+{
+  "releasedDate": "2022-09-29",
+  "duration": "02:34" ,
+  "title": "lasting lover",
+  "artists": ["sigla"]
+}
+###
+PUT http://localhost:3000/songs/1
+
+###
+DELETE http://localhost:3000/songs/1
