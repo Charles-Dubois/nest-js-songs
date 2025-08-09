@@ -1,12 +1,9 @@
 GET http://localhost:3000
 
-###
+### GET ALL SONGS
 GET http://localhost:3000/songs
 
-###
-GET http://localhost:3000/songs/1
-
-###
+### CREATE SONG
 POST http://localhost:3000/songs
 Content-Type: application/json
 
@@ -16,8 +13,13 @@ Content-Type: application/json
   "title": "lasting lover",
   "artists": ["sigla"]
 }
-###
+
+### GET ONE SONG
+GET http://localhost:3000/songs/1
+
+
+### UPDATE SONG
 PUT http://localhost:3000/songs/1
 
-###
+### DELETE SONG
 DELETE http://localhost:3000/songs/1

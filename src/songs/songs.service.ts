@@ -10,6 +10,7 @@ export class SongsService {
   }
 
   findAll() {
+    throw new Error('Error in DB')
     return this.songs;
   }
 }
